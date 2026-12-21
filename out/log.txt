@@ -1,0 +1,61 @@
+**********************
+PowerShell transcript start
+Start time: 20261221231238
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -command . 'D:\a\_temp\7a1e047b-77ca-4189-9797-7fd1b3d79762.ps1'
+Process ID: 6944
+PSVersion: 7.6.11
+PSEdition: Core
+GitCommitId: 7.6.11
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is D:\a\bootstiq\bootstiq\out\log.txt
+
+
+CE40AC402B6E0D6C8131B99D6762714AD078F0CB17A7B831F6C2B50CE5D27D4E
+Root "Trusted Root Certification Authorities"
+Signature matches Public Key
+Certificate "7A255AB4-8CC9-4177-9233-A90D619E1B28" added to store.
+CertUtil: -addstore command completed successfully.
+TrustedPeople "Trusted People"
+Signature matches Public Key
+Certificate "7A255AB4-8CC9-4177-9233-A90D619E1B28" added to store.
+CertUtil: -addstore command completed successfully.
+Done Adding Additional Store
+Successfully signed: D:\a\bootstiq\bootstiq\w\signed.msix
+
+
+
+Name              : NEXORALLC.BootStiq
+Version           : 2.0.0.0
+PackageFamilyName : NEXORALLC.BootStiq_j1dw4yrzf6r9j
+Status            : Ok
+InstallLocation   : C:\Program Files\WindowsApps\NEXORALLC.BootStiq_2.0.0.0_x64__j1dw4yrzf6r9j
+
+
+
+store app running: True path: C:\Program Files\WindowsApps\NEXORALLC.BootStiq_2.0.0.0_x64__j1dw4yrzf6r9j\BootStiq.exe
+
+TimeCreated : 12/21/2026 11:12:45 PM
+Message     : Activation of app NEXORALLC.BootStiq_j1dw4yrzf6r9j!BootStiq attempted. Execution state: Attempted
+              activation of the app, 0, The operation completed successfully..
+
+TimeCreated : 12/9/2026 9:21:47 PM
+Message     : 
+
+TimeCreated : 12/9/2026 9:18:56 PM
+Message     : 
+
+left after uninstall: 0
+**********************
+PowerShell transcript end
+End time: 20261221231300
+**********************
