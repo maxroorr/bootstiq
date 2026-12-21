@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bootstiq.nexorallc.co/sitemap.xml
